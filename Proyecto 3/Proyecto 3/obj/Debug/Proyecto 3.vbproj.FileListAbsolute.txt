@@ -1,0 +1,12 @@
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\bin\Debug\Proyecto 3.exe.config
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\bin\Debug\Proyecto 3.exe
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\bin\Debug\Proyecto 3.pdb
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\bin\Debug\Proyecto 3.xml
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto 3.vbprojAssemblyReference.cache
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto_3.Form1.resources
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto_3.Resources.resources
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto 3.vbproj.GenerateResource.cache
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto 3.vbproj.CoreCompileInputs.cache
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto 3.exe
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto 3.xml
+C:\Diego Martínez 24535\Proyecto 3\Proyecto 3\obj\Debug\Proyecto 3.pdb
